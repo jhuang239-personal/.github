@@ -1,4 +1,4 @@
-# Hi, I'm Kim Wong 👋
+# Hi, I'm Kim Huang 👋
 
 **Software Engineer · Backend Development · Cloud & DevOps · Applied AI**
 
@@ -43,5 +43,5 @@ I'm a software engineer based in Hong Kong, focused on building maintainable bac
 ## Connect with Me
 
 - Portfolio: [resume.codemonkeykim.dev](https://resume.codemonkeykim.dev/)
-- LinkedIn: [Kim Wong](https://www.linkedin.com/in/kim-huang-ab47a220a/)
+- LinkedIn: [Kim Huang](https://www.linkedin.com/in/kim-huang-ab47a220a/)
 - GitHub: [@jhuang239](https://github.com/jhuang239)
